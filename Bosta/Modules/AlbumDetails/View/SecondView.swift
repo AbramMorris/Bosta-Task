@@ -57,33 +57,30 @@ class SecondView: UIViewController, UISearchBarDelegate, UICollectionViewDataSou
     
     func collectionView(_ collectionView: UICollectionView,
                         layout collectionViewLayout: UICollectionViewLayout,
-                        sizeForItemAt indexPath: IndexPath) -> CGSize {
-        let itemsPerRow: CGFloat = 3
-        let padding: CGFloat = 8
-        let totalPadding = padding * (itemsPerRow + 1)
-        let availableWidth = collectionView.frame.width - totalPadding
-        let widthPerItem = floor(availableWidth / itemsPerRow)
-        return CGSize(width: widthPerItem, height: widthPerItem)
-    }
-
-
-    func collectionView(_ collectionView: UICollectionView,
-                        layout collectionViewLayout: UICollectionViewLayout,
                         insetForSectionAt section: Int) -> UIEdgeInsets {
-        return UIEdgeInsets(top: 8, left: 8, bottom: 8, right: 8)
+        return .zero  // remove all insets
     }
 
     func collectionView(_ collectionView: UICollectionView,
                         layout collectionViewLayout: UICollectionViewLayout,
                         minimumLineSpacingForSectionAt section: Int) -> CGFloat {
-        return 8
+        return 0  // no vertical spacing
     }
 
     func collectionView(_ collectionView: UICollectionView,
                         layout collectionViewLayout: UICollectionViewLayout,
                         minimumInteritemSpacingForSectionAt section: Int) -> CGFloat {
-        return 8
+        return 0  // no horizontal spacing
     }
+
+    func collectionView(_ collectionView: UICollectionView,
+                        layout collectionViewLayout: UICollectionViewLayout,
+                        sizeForItemAt indexPath: IndexPath) -> CGSize {
+        let itemsPerRow: CGFloat = 3
+        let widthPerItem = floor(collectionView.frame.width / itemsPerRow)
+        return CGSize(width: widthPerItem, height: widthPerItem)
+    }
+
     func collectionView(_ collectionView: UICollectionView, didSelectItemAt indexPath: IndexPath) {
         let photo = filtered[indexPath.item]
         let storyboard = UIStoryboard(name: "Main", bundle: nil)

@@ -14,19 +14,19 @@ class CollectionViewCell: UICollectionViewCell {
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code
-        imageView.contentMode = .scaleAspectFill
-            imageView.clipsToBounds = true
-            imageView.layer.cornerRadius = 8
-            imageView.translatesAutoresizingMaskIntoConstraints = false
-            NSLayoutConstraint.activate([
-                imageView.widthAnchor.constraint(equalToConstant: 150),
-                imageView.heightAnchor.constraint(equalToConstant: 150)
-            ])
-            
-            labelView.font = UIFont.systemFont(ofSize: 12)
-            labelView.textAlignment = .center
-            labelView.backgroundColor = UIColor.black.withAlphaComponent(0.3)
-            labelView.textColor = .white
+//        imageView.contentMode = .scaleAspectFill
+//            imageView.clipsToBounds = true
+//            imageView.layer.cornerRadius = 8
+//            imageView.translatesAutoresizingMaskIntoConstraints = false
+//            NSLayoutConstraint.activate([
+//                imageView.widthAnchor.constraint(equalToConstant: 100),
+//                imageView.heightAnchor.constraint(equalToConstant: 100)
+//            ])
+//            
+//            labelView.font = UIFont.systemFont(ofSize: 12)
+//            labelView.textAlignment = .center
+//            labelView.backgroundColor = UIColor.black.withAlphaComponent(0.3)
+//            labelView.textColor = .white
     }
 
     func configure(with photo: Photo) {

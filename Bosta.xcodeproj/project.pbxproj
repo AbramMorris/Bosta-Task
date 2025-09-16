@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A402B02B2E78D0AF009C5CAF /* CombineMoya in Frameworks */ = {isa = PBXBuildFile; productRef = A402B02A2E78D0AF009C5CAF /* CombineMoya */; };
+		A402B02D2E78D0AF009C5CAF /* Moya in Frameworks */ = {isa = PBXBuildFile; productRef = A402B02C2E78D0AF009C5CAF /* Moya */; };
+		A402B02F2E78D0AF009C5CAF /* ReactiveMoya in Frameworks */ = {isa = PBXBuildFile; productRef = A402B02E2E78D0AF009C5CAF /* ReactiveMoya */; };
+		A402B0312E78D0AF009C5CAF /* RxMoya in Frameworks */ = {isa = PBXBuildFile; productRef = A402B0302E78D0AF009C5CAF /* RxMoya */; };
+		A402B0342E78D22B009C5CAF /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = A402B0332E78D22B009C5CAF /* Kingfisher */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		A402AFEF2E77EEE7009C5CAF /* Bosta.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Bosta.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +44,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A402B02D2E78D0AF009C5CAF /* Moya in Frameworks */,
+				A402B02B2E78D0AF009C5CAF /* CombineMoya in Frameworks */,
+				A402B0312E78D0AF009C5CAF /* RxMoya in Frameworks */,
+				A402B02F2E78D0AF009C5CAF /* ReactiveMoya in Frameworks */,
+				A402B0342E78D22B009C5CAF /* Kingfisher in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +91,11 @@
 			);
 			name = Bosta;
 			packageProductDependencies = (
+				A402B02A2E78D0AF009C5CAF /* CombineMoya */,
+				A402B02C2E78D0AF009C5CAF /* Moya */,
+				A402B02E2E78D0AF009C5CAF /* ReactiveMoya */,
+				A402B0302E78D0AF009C5CAF /* RxMoya */,
+				A402B0332E78D22B009C5CAF /* Kingfisher */,
 			);
 			productName = Bosta;
 			productReference = A402AFEF2E77EEE7009C5CAF /* Bosta.app */;
@@ -107,6 +125,10 @@
 			);
 			mainGroup = A402AFE62E77EEE7009C5CAF;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A402B0292E78D0AF009C5CAF /* XCRemoteSwiftPackageReference "Moya" */,
+				A402B0322E78D22B009C5CAF /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A402AFF02E77EEE7009C5CAF /* Products */;
 			projectDirPath = "";
@@ -337,6 +359,53 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A402B0292E78D0AF009C5CAF /* XCRemoteSwiftPackageReference "Moya" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Moya/Moya.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 15.0.3;
+			};
+		};
+		A402B0322E78D22B009C5CAF /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.5.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A402B02A2E78D0AF009C5CAF /* CombineMoya */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A402B0292E78D0AF009C5CAF /* XCRemoteSwiftPackageReference "Moya" */;
+			productName = CombineMoya;
+		};
+		A402B02C2E78D0AF009C5CAF /* Moya */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A402B0292E78D0AF009C5CAF /* XCRemoteSwiftPackageReference "Moya" */;
+			productName = Moya;
+		};
+		A402B02E2E78D0AF009C5CAF /* ReactiveMoya */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A402B0292E78D0AF009C5CAF /* XCRemoteSwiftPackageReference "Moya" */;
+			productName = ReactiveMoya;
+		};
+		A402B0302E78D0AF009C5CAF /* RxMoya */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A402B0292E78D0AF009C5CAF /* XCRemoteSwiftPackageReference "Moya" */;
+			productName = RxMoya;
+		};
+		A402B0332E78D22B009C5CAF /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A402B0322E78D22B009C5CAF /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A402AFE72E77EEE7009C5CAF /* Project object */;
 }
